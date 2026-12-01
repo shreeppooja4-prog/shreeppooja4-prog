@@ -1,4 +1,4 @@
-# 👋 Hi there!
+# POOJA SHREE P
 
 I'm Pooja Shree, a BCA student specializing in Artificial Intelligence and Machine Learning, with a growing interest in building intelligent and data-driven applications.
 
