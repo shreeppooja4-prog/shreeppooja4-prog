@@ -1,55 +1,60 @@
-# ✦ Pooja Shree
+# ✦ Hey, I'm Pooja Shree
 
-### Aspiring AI/ML Engineer
+### Aspiring AI/ML Engineer · Data Science · Agentic AI
 
-Hey there! I'm a BCA student specializing in Artificial Intelligence and Machine Learning, interested in building intelligent, data-driven applications.
+BCA student specializing in Artificial Intelligence and Machine Learning. I enjoy turning data into insights, experimenting with machine learning, and building AI-powered applications.
 
-I enjoy working with data, experimenting with machine learning algorithms, and exploring how AI can be used to solve real-world problems. This space is where I document my learning, projects, and ideas.
-
----
-
-### ◇ What I Build
-
-📊 **Data Visualization**  
-Creating interactive dashboards using Power BI to explore data, identify patterns, and communicate insights.
-
-🧠 **Machine Learning**  
-Performing data analysis and training ML models using different algorithms to explore predictive modeling.
-
-🗄️ **Database Management**  
-Working with SQL queries and relational database concepts to organize and manage data.
-
-🤖 **Agentic AI**  
-Exploring AI-powered web scraping by combining Python, web data collection, and the OpenAI API.
-
-🌿 **SORTWISE AI**  
-A smart waste management project focused on reporting issues, prioritising problems, and tracking actions for cleaner campus environments.
+Interested in exploring full-stack development and creating applications that bring intelligent solutions to life.
 
 ---
 
-### ◇ Tech Stack
+### 🧩 What I Do
 
-**Languages & Data**  
-`Python` `SQL` `Pandas` `NumPy`
-
-**AI & Visualization**  
-`Machine Learning` `Power BI` `Jupyter Notebook` `OpenAI API`
-
-**Tools**  
-`VS Code` `Git` `GitHub`
+- 📊 **Data Visualization** — Power BI dashboards and Tableau
+- 🤖 **Machine Learning** — Data analysis, model training and algorithm experimentation
+- 🌐 **Agentic AI** — LLM-powered web scraping using the OpenAI API
+- 🗄️ **Database Management** — SQL queries and relational database concepts
 
 ---
 
-### ◇ Beyond the Code
+### 🚀 Featured Work
 
-Currently deepening my knowledge of AI/ML and data science, while looking forward to exploring full-stack development and learning how to build complete applications.
-
-My goal is to grow into an AI/ML Engineer who can turn data and intelligent models into useful, user-friendly solutions.
+| Project | What I explored |
+|---|---|
+| **Agentic AI Web Scraper** | Python, web scraping & OpenAI API |
+| **Machine Learning Fundamentals** | Data analysis & ML algorithms |
+| **Data Visualization** | Power BI dashboards |
+| **Database Management System** | SQL & database concepts |
+| **SORTWISE AI** | Smart waste management & sustainability |
 
 ---
 
-### ◇ Let's Connect
+### ⚙️ Tech Stack
 
-[LinkedIn](https://www.linkedin.com/in/pooja-shree-p-aa909a377/) · [GitHub](https://github.com/shreeppooja4-prog)
+**Languages & Data**
 
-*Curious mind. Data-driven thinking. Building with purpose.* ✨
+`Python` `SQL` `Java`
+
+**Data & AI**
+
+`Pandas` `NumPy` `Power BI` `Tableau` `OpenAI API`
+
+**Tools**
+
+`Jupyter Notebook` `VS Code` `Git` `GitHub`
+
+---
+
+### 🌱 Currently
+
+Learning more about machine learning, agentic AI, and data-driven applications.
+
+**Future interest:** Full-stack development · AI-powered web applications
+
+---
+
+### ☕ Connect with me
+
+[LinkedIn ↗](https://www.linkedin.com/in/pooja-shree-p-aa909a377/) · [GitHub ↗](https://github.com/shreeppooja4-prog)
+
+*Curious by nature. Building one project at a time.* ✦
